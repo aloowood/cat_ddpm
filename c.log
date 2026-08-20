@@ -1,0 +1,1015 @@
+ Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 28/50 started
+  [Epoch 28] Batch 100/875 | Loss: 0.0155 | Last 100 batches: 92.0s (0.92s/batch) | Speed: 17.4 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 28] Batch 200/875 | Loss: 0.0160 | Last 100 batches: 92.7s (0.93s/batch) | Speed: 17.3 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 28] Batch 300/875 | Loss: 0.0173 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 24000] Generating sample grid...
+  [Step 24000] Grid saved to samples_diff/step_024000.png (29.7s)
+  [Epoch 28] Batch 400/875 | Loss: 0.0211 | Last 100 batches: 125.5s (1.25s/batch) | Speed: 12.8 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 28] Batch 500/875 | Loss: 0.0347 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 28] Batch 600/875 | Loss: 0.0102 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 28] Batch 700/875 | Loss: 0.0162 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 28] Batch 800/875 | Loss: 0.0093 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 28/50 finished | Avg Loss: 0.0188 | Time: 861.2s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 29/50 started
+  [Epoch 29] Batch 100/875 | Loss: 0.0183 | Last 100 batches: 92.0s (0.92s/batch) | Speed: 17.4 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 29] Batch 200/875 | Loss: 0.0142 | Last 100 batches: 92.2s (0.92s/batch) | Speed: 17.4 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 29] Batch 300/875 | Loss: 0.0164 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 29] Batch 400/875 | Loss: 0.0462 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 29] Batch 500/875 | Loss: 0.0207 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 25000] Generating sample grid...
+  [Step 25000] Grid saved to samples_diff/step_025000.png (29.8s)
+  [Epoch 29] Batch 600/875 | Loss: 0.0181 | Last 100 batches: 125.5s (1.25s/batch) | Speed: 12.8 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 29] Batch 700/875 | Loss: 0.0148 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 29] Batch 800/875 | Loss: 0.0210 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 29/50 finished | Avg Loss: 0.0189 | Time: 860.8s (14.3 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 30/50 started
+  [Epoch 30] Batch 100/875 | Loss: 0.0132 | Last 100 batches: 93.0s (0.93s/batch) | Speed: 17.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 30] Batch 200/875 | Loss: 0.0054 | Last 100 batches: 91.7s (0.92s/batch) | Speed: 17.4 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 30] Batch 300/875 | Loss: 0.0104 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 30] Batch 400/875 | Loss: 0.0166 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 30] Batch 500/875 | Loss: 0.0088 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 30] Batch 600/875 | Loss: 0.0168 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 26000] Generating sample grid...
+  [Step 26000] Grid saved to samples_diff/step_026000.png (29.8s)
+  [Epoch 30] Batch 700/875 | Loss: 0.0318 | Last 100 batches: 125.5s (1.25s/batch) | Speed: 12.8 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 30] Batch 800/875 | Loss: 0.0138 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 30/50 finished | Avg Loss: 0.0189 | Time: 861.1s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+  EMA snapshot saved: checkpoints_diff/ema_epoch_30.pt
+
+>>> Epoch 31/50 started
+  [Epoch 31] Batch 100/875 | Loss: 0.0126 | Last 100 batches: 92.1s (0.92s/batch) | Speed: 17.4 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 31] Batch 200/875 | Loss: 0.0152 | Last 100 batches: 93.1s (0.93s/batch) | Speed: 17.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 31] Batch 300/875 | Loss: 0.0091 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 31] Batch 400/875 | Loss: 0.0119 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 31] Batch 500/875 | Loss: 0.0098 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 31] Batch 600/875 | Loss: 0.0280 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 31] Batch 700/875 | Loss: 0.0123 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 27000] Generating sample grid...
+  [Step 27000] Grid saved to samples_diff/step_027000.png (29.8s)
+  [Epoch 31] Batch 800/875 | Loss: 0.0287 | Last 100 batches: 125.6s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 31/50 finished | Avg Loss: 0.0199 | Time: 861.5s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 32/50 started
+  [Epoch 32] Batch 100/875 | Loss: 0.0177 | Last 100 batches: 88.9s (0.89s/batch) | Speed: 18.0 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 32] Batch 200/875 | Loss: 0.0212 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 32] Batch 300/875 | Loss: 0.0150 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 32] Batch 400/875 | Loss: 0.0201 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 32] Batch 500/875 | Loss: 0.0188 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 32] Batch 600/875 | Loss: 0.0345 | Last 100 batches: 95.9s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 32] Batch 700/875 | Loss: 0.0165 | Last 100 batches: 95.9s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 32] Batch 800/875 | Loss: 0.0191 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 28000] Generating sample grid...
+  [Step 28000] Grid saved to samples_diff/step_028000.png (29.7s)
+<<< Epoch 32/50 finished | Avg Loss: 0.0189 | Time: 861.6s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 33/50 started
+  [Epoch 33] Batch 100/875 | Loss: 0.0082 | Last 100 batches: 88.9s (0.89s/batch) | Speed: 18.0 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 33] Batch 200/875 | Loss: 0.0119 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 33] Batch 300/875 | Loss: 0.0244 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 33] Batch 400/875 | Loss: 0.0190 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 33] Batch 500/875 | Loss: 0.0229 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 33] Batch 600/875 | Loss: 0.0154 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 33] Batch 700/875 | Loss: 0.0306 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 33] Batch 800/875 | Loss: 0.0171 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 33/50 finished | Avg Loss: 0.0188 | Time: 831.7s (13.9 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 34/50 started
+  [Epoch 34] Batch 100/875 | Loss: 0.0166 | Last 100 batches: 91.5s (0.92s/batch) | Speed: 17.5 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 29000] Generating sample grid...
+  [Step 29000] Grid saved to samples_diff/step_029000.png (29.7s)
+  [Epoch 34] Batch 200/875 | Loss: 0.0162 | Last 100 batches: 123.0s (1.23s/batch) | Speed: 13.0 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 34] Batch 300/875 | Loss: 0.0170 | Last 100 batches: 95.9s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 34] Batch 400/875 | Loss: 0.0302 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 34] Batch 500/875 | Loss: 0.0246 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.6 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 34] Batch 600/875 | Loss: 0.0100 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 34] Batch 700/875 | Loss: 0.0153 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 34] Batch 800/875 | Loss: 0.0303 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 34/50 finished | Avg Loss: 0.0192 | Time: 861.6s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 35/50 started
+  [Epoch 35] Batch 100/875 | Loss: 0.0136 | Last 100 batches: 91.4s (0.91s/batch) | Speed: 17.5 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 35] Batch 200/875 | Loss: 0.0075 | Last 100 batches: 93.3s (0.93s/batch) | Speed: 17.1 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 30000] Generating sample grid...
+  [Step 30000] Grid saved to samples_diff/step_030000.png (29.8s)
+  [Epoch 35] Batch 300/875 | Loss: 0.0207 | Last 100 batches: 125.5s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 35] Batch 400/875 | Loss: 0.0236 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 35] Batch 500/875 | Loss: 0.0212 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 35] Batch 600/875 | Loss: 0.0165 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 35] Batch 700/875 | Loss: 0.0192 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 35] Batch 800/875 | Loss: 0.0201 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 35/50 finished | Avg Loss: 0.0190 | Time: 861.4s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 36/50 started
+  [Epoch 36] Batch 100/875 | Loss: 0.0183 | Last 100 batches: 91.4s (0.91s/batch) | Speed: 17.5 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 36] Batch 200/875 | Loss: 0.0069 | Last 100 batches: 93.3s (0.93s/batch) | Speed: 17.1 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 36] Batch 300/875 | Loss: 0.0180 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 31000] Generating sample grid...
+  [Step 31000] Grid saved to samples_diff/step_031000.png (29.8s)
+  [Epoch 36] Batch 400/875 | Loss: 0.0101 | Last 100 batches: 125.5s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 36] Batch 500/875 | Loss: 0.0084 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 36] Batch 600/875 | Loss: 0.0181 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 36] Batch 700/875 | Loss: 0.0146 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 36] Batch 800/875 | Loss: 0.0247 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 36/50 finished | Avg Loss: 0.0191 | Time: 861.3s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 37/50 started
+  [Epoch 37] Batch 100/875 | Loss: 0.0237 | Last 100 batches: 91.4s (0.91s/batch) | Speed: 17.5 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 37] Batch 200/875 | Loss: 0.0113 | Last 100 batches: 93.0s (0.93s/batch) | Speed: 17.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 37] Batch 300/875 | Loss: 0.0130 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 37] Batch 400/875 | Loss: 0.0119 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 37] Batch 500/875 | Loss: 0.0118 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 32000] Generating sample grid...
+  [Step 32000] Grid saved to samples_diff/step_032000.png (29.8s)
+  [Epoch 37] Batch 600/875 | Loss: 0.0156 | Last 100 batches: 125.6s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 37] Batch 700/875 | Loss: 0.0143 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 37] Batch 800/875 | Loss: 0.0144 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 37/50 finished | Avg Loss: 0.0194 | Time: 860.9s (14.3 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 38/50 started
+  [Epoch 38] Batch 100/875 | Loss: 0.0187 | Last 100 batches: 91.4s (0.91s/batch) | Speed: 17.5 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 38] Batch 200/875 | Loss: 0.0165 | Last 100 batches: 93.0s (0.93s/batch) | Speed: 17.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 38] Batch 300/875 | Loss: 0.0232 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 38] Batch 400/875 | Loss: 0.0108 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 38] Batch 500/875 | Loss: 0.0140 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 38] Batch 600/875 | Loss: 0.0293 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 33000] Generating sample grid...
+  [Step 33000] Grid saved to samples_diff/step_033000.png (29.7s)
+  [Epoch 38] Batch 700/875 | Loss: 0.0191 | Last 100 batches: 125.6s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 38] Batch 800/875 | Loss: 0.0065 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 38/50 finished | Avg Loss: 0.0186 | Time: 860.7s (14.3 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 39/50 started
+  [Epoch 39] Batch 100/875 | Loss: 0.0173 | Last 100 batches: 91.8s (0.92s/batch) | Speed: 17.4 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 39] Batch 200/875 | Loss: 0.0132 | Last 100 batches: 93.0s (0.93s/batch) | Speed: 17.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 39] Batch 300/875 | Loss: 0.0241 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 39] Batch 400/875 | Loss: 0.0125 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 39] Batch 500/875 | Loss: 0.0126 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 39] Batch 600/875 | Loss: 0.0187 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 39] Batch 700/875 | Loss: 0.0233 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 34000] Generating sample grid...
+  [Step 34000] Grid saved to samples_diff/step_034000.png (29.7s)
+  [Epoch 39] Batch 800/875 | Loss: 0.0197 | Last 100 batches: 125.6s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 39/50 finished | Avg Loss: 0.0187 | Time: 861.1s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 40/50 started
+  [Epoch 40] Batch 100/875 | Loss: 0.0245 | Last 100 batches: 88.9s (0.89s/batch) | Speed: 18.0 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 40] Batch 200/875 | Loss: 0.0090 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 40] Batch 300/875 | Loss: 0.0192 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.6 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 40] Batch 400/875 | Loss: 0.0335 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 40] Batch 500/875 | Loss: 0.0251 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 40] Batch 600/875 | Loss: 0.0230 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 40] Batch 700/875 | Loss: 0.0135 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 40] Batch 800/875 | Loss: 0.0134 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 35000] Generating sample grid...
+  [Step 35000] Grid saved to samples_diff/step_035000.png (29.8s)
+<<< Epoch 40/50 finished | Avg Loss: 0.0186 | Time: 861.2s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+  EMA snapshot saved: checkpoints_diff/ema_epoch_40.pt
+
+>>> Epoch 41/50 started
+  [Epoch 41] Batch 100/875 | Loss: 0.0210 | Last 100 batches: 88.8s (0.89s/batch) | Speed: 18.0 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 41] Batch 200/875 | Loss: 0.0165 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 41] Batch 300/875 | Loss: 0.0509 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 41] Batch 400/875 | Loss: 0.0252 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 41] Batch 500/875 | Loss: 0.0216 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 41] Batch 600/875 | Loss: 0.0219 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 41] Batch 700/875 | Loss: 0.0238 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 41] Batch 800/875 | Loss: 0.0151 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 41/50 finished | Avg Loss: 0.0187 | Time: 831.4s (13.9 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 42/50 started
+  [Epoch 42] Batch 100/875 | Loss: 0.0270 | Last 100 batches: 89.9s (0.90s/batch) | Speed: 17.8 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 36000] Generating sample grid...
+  [Step 36000] Grid saved to samples_diff/step_036000.png (29.7s)
+  [Epoch 42] Batch 200/875 | Loss: 0.0444 | Last 100 batches: 124.7s (1.25s/batch) | Speed: 12.8 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 42] Batch 300/875 | Loss: 0.0187 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 42] Batch 400/875 | Loss: 0.0186 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 42] Batch 500/875 | Loss: 0.0109 | Last 100 batches: 96.0s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 42] Batch 600/875 | Loss: 0.0202 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 42] Batch 700/875 | Loss: 0.0253 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 42] Batch 800/875 | Loss: 0.0164 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 42/50 finished | Avg Loss: 0.0185 | Time: 861.1s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 43/50 started
+  [Epoch 43] Batch 100/875 | Loss: 0.0240 | Last 100 batches: 89.8s (0.90s/batch) | Speed: 17.8 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 43] Batch 200/875 | Loss: 0.0100 | Last 100 batches: 94.6s (0.95s/batch) | Speed: 16.9 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 37000] Generating sample grid...
+  [Step 37000] Grid saved to samples_diff/step_037000.png (29.8s)
+  [Epoch 43] Batch 300/875 | Loss: 0.0079 | Last 100 batches: 125.6s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 43] Batch 400/875 | Loss: 0.0094 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 43] Batch 500/875 | Loss: 0.0204 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 43] Batch 600/875 | Loss: 0.0323 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.6 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 43] Batch 700/875 | Loss: 0.0139 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 43] Batch 800/875 | Loss: 0.0129 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 43/50 finished | Avg Loss: 0.0190 | Time: 861.2s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 44/50 started
+  [Epoch 44] Batch 100/875 | Loss: 0.0221 | Last 100 batches: 89.9s (0.90s/batch) | Speed: 17.8 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 44] Batch 200/875 | Loss: 0.0074 | Last 100 batches: 94.6s (0.95s/batch) | Speed: 16.9 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 44] Batch 300/875 | Loss: 0.0204 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 38000] Generating sample grid...
+  [Step 38000] Grid saved to samples_diff/step_038000.png (29.7s)
+  [Epoch 44] Batch 400/875 | Loss: 0.0082 | Last 100 batches: 125.5s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 44] Batch 500/875 | Loss: 0.0135 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 44] Batch 600/875 | Loss: 0.0266 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 44] Batch 700/875 | Loss: 0.0219 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 44] Batch 800/875 | Loss: 0.0217 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 44/50 finished | Avg Loss: 0.0190 | Time: 861.1s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 45/50 started
+  [Epoch 45] Batch 100/875 | Loss: 0.0122 | Last 100 batches: 89.8s (0.90s/batch) | Speed: 17.8 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 45] Batch 200/875 | Loss: 0.0348 | Last 100 batches: 94.6s (0.95s/batch) | Speed: 16.9 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 45] Batch 300/875 | Loss: 0.0136 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 45] Batch 400/875 | Loss: 0.0221 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 45] Batch 500/875 | Loss: 0.0192 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 39000] Generating sample grid...
+  [Step 39000] Grid saved to samples_diff/step_039000.png (29.7s)
+  [Epoch 45] Batch 600/875 | Loss: 0.0170 | Last 100 batches: 125.6s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 45] Batch 700/875 | Loss: 0.0135 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 45] Batch 800/875 | Loss: 0.0105 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 45/50 finished | Avg Loss: 0.0184 | Time: 861.0s (14.3 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 46/50 started
+  [Epoch 46] Batch 100/875 | Loss: 0.0467 | Last 100 batches: 90.0s (0.90s/batch) | Speed: 17.8 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 46] Batch 200/875 | Loss: 0.0156 | Last 100 batches: 94.6s (0.95s/batch) | Speed: 16.9 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 46] Batch 300/875 | Loss: 0.0168 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 46] Batch 400/875 | Loss: 0.0158 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 46] Batch 500/875 | Loss: 0.0131 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 46] Batch 600/875 | Loss: 0.0184 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 40000] Generating sample grid...
+  [Step 40000] Grid saved to samples_diff/step_040000.png (29.8s)
+  [Epoch 46] Batch 700/875 | Loss: 0.0283 | Last 100 batches: 125.6s (1.26s/batch) | Speed: 12.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 46] Batch 800/875 | Loss: 0.0118 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 46/50 finished | Avg Loss: 0.0186 | Time: 860.8s (14.3 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 47/50 started
+  [Epoch 47] Batch 100/875 | Loss: 0.0150 | Last 100 batches: 90.2s (0.90s/batch) | Speed: 17.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 47] Batch 200/875 | Loss: 0.0152 | Last 100 batches: 94.8s (0.95s/batch) | Speed: 16.9 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 47] Batch 300/875 | Loss: 0.0179 | Last 100 batches: 95.7s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 47] Batch 400/875 | Loss: 0.0146 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 47] Batch 500/875 | Loss: 0.0101 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 47] Batch 600/875 | Loss: 0.0279 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 47] Batch 700/875 | Loss: 0.0392 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 41000] Generating sample grid...
+  [Step 41000] Grid saved to samples_diff/step_041000.png (29.7s)
+  [Epoch 47] Batch 800/875 | Loss: 0.0072 | Last 100 batches: 125.5s (1.25s/batch) | Speed: 12.8 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 47/50 finished | Avg Loss: 0.0186 | Time: 861.1s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 48/50 started
+  [Epoch 48] Batch 100/875 | Loss: 0.0161 | Last 100 batches: 88.9s (0.89s/batch) | Speed: 18.0 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 48] Batch 200/875 | Loss: 0.0071 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 48] Batch 300/875 | Loss: 0.0093 | Last 100 batches: 96.1s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 48] Batch 400/875 | Loss: 0.0249 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 48] Batch 500/875 | Loss: 0.0166 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 48] Batch 600/875 | Loss: 0.0140 | Last 100 batches: 95.9s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 48] Batch 700/875 | Loss: 0.0125 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 48] Batch 800/875 | Loss: 0.0103 | Last 100 batches: 95.8s (0.96s/batch) | Speed: 16.7 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 42000] Generating sample grid...
+  [Step 42000] Grid saved to samples_diff/step_042000.png (29.8s)
+<<< Epoch 48/50 finished | Avg Loss: 0.0186 | Time: 861.5s (14.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 49/50 started
+  [Epoch 49] Batch 100/875 | Loss: 0.0193 | Last 100 batches: 73.7s (0.74s/batch) | Speed: 21.7 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 49] Batch 200/875 | Loss: 0.0212 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 49] Batch 300/875 | Loss: 0.0151 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 49] Batch 400/875 | Loss: 0.0097 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 49] Batch 500/875 | Loss: 0.0181 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 49] Batch 600/875 | Loss: 0.0200 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 49] Batch 700/875 | Loss: 0.0078 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 49] Batch 800/875 | Loss: 0.0330 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 49/50 finished | Avg Loss: 0.0184 | Time: 407.3s (6.8 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 50/50 started
+  [Epoch 50] Batch 100/875 | Loss: 0.0130 | Last 100 batches: 43.2s (0.43s/batch) | Speed: 37.0 img/s | GPU mem: 1.2/23.7 GB
+
+  [Step 43000] Generating sample grid...
+  [Step 43000] Grid saved to samples_diff/step_043000.png (13.6s)
+  [Epoch 50] Batch 200/875 | Loss: 0.0163 | Last 100 batches: 56.6s (0.57s/batch) | Speed: 28.3 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 50] Batch 300/875 | Loss: 0.0218 | Last 100 batches: 43.1s (0.43s/batch) | Speed: 37.1 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 50] Batch 400/875 | Loss: 0.0178 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 50] Batch 500/875 | Loss: 0.0139 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 50] Batch 600/875 | Loss: 0.0094 | Last 100 batches: 43.1s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 50] Batch 700/875 | Loss: 0.0123 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+  [Epoch 50] Batch 800/875 | Loss: 0.0308 | Last 100 batches: 43.0s (0.43s/batch) | Speed: 37.2 img/s | GPU mem: 1.2/23.7 GB
+<<< Epoch 50/50 finished | Avg Loss: 0.0187 | Time: 390.4s (6.5 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+  EMA snapshot saved: checkpoints_diff/ema_epoch_50.pt
+============================================================
+Training complete!
+============================================================
+(denv) alimuhsin@mussenvm:~/ddpm$ python train_diff.py
+============================================================
+Device: cuda
+GPU: NVIDIA L4
+VRAM: 23.7 GB
+============================================================
+Loading dataset...
+Dataset loaded: 14004 images, 875 batches per epoch.
+Building model...
+Model parameters: 56,067,779
+Optimizer and EMA initialized.
+Resuming from checkpoint: checkpoints_diff/latest.pt
+Resumed at epoch 50, step 43750
+============================================================
+Starting training: 50 -> 150 epochs
+============================================================
+
+>>> Epoch 51/150 started
+  [Epoch 51] Batch 100/875 | Loss: 0.0146 | LR: 1.5e-04 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 51] Batch 200/875 | Loss: 0.0196 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 44000] Generating sample grid...
+  [Step 44000] Grid saved to samples_diff/step_044000.png (13.6s)
+  [Epoch 51] Batch 300/875 | Loss: 0.0136 | LR: 1.5e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 51] Batch 400/875 | Loss: 0.0091 | LR: 1.5e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 51] Batch 500/875 | Loss: 0.0154 | LR: 1.5e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 51] Batch 600/875 | Loss: 0.0075 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 51] Batch 700/875 | Loss: 0.0153 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 51] Batch 800/875 | Loss: 0.0287 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 51/150 finished | Avg Loss: 0.0184 | Time: 397.0s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 52/150 started
+  [Epoch 52] Batch 100/875 | Loss: 0.0258 | LR: 1.5e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 52] Batch 200/875 | Loss: 0.0102 | LR: 1.5e-04 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 52] Batch 300/875 | Loss: 0.0278 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 45000] Generating sample grid...
+  [Step 45000] Grid saved to samples_diff/step_045000.png (13.7s)
+  [Epoch 52] Batch 400/875 | Loss: 0.0219 | LR: 1.5e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 52] Batch 500/875 | Loss: 0.0122 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 52] Batch 600/875 | Loss: 0.0213 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 52] Batch 700/875 | Loss: 0.0214 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 52] Batch 800/875 | Loss: 0.0082 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 52/150 finished | Avg Loss: 0.0181 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 53/150 started
+  [Epoch 53] Batch 100/875 | Loss: 0.0316 | LR: 1.5e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 53] Batch 200/875 | Loss: 0.0152 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 53] Batch 300/875 | Loss: 0.0197 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 53] Batch 400/875 | Loss: 0.0240 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 53] Batch 500/875 | Loss: 0.0102 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 46000] Generating sample grid...
+  [Step 46000] Grid saved to samples_diff/step_046000.png (13.7s)
+  [Epoch 53] Batch 600/875 | Loss: 0.0090 | LR: 1.5e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 53] Batch 700/875 | Loss: 0.0118 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 53] Batch 800/875 | Loss: 0.0109 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 53/150 finished | Avg Loss: 0.0183 | Time: 397.2s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 54/150 started
+  [Epoch 54] Batch 100/875 | Loss: 0.0186 | LR: 1.5e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 54] Batch 200/875 | Loss: 0.0104 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 54] Batch 300/875 | Loss: 0.0290 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 54] Batch 400/875 | Loss: 0.0192 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 54] Batch 500/875 | Loss: 0.0206 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 54] Batch 600/875 | Loss: 0.0349 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 47000] Generating sample grid...
+  [Step 47000] Grid saved to samples_diff/step_047000.png (13.7s)
+  [Epoch 54] Batch 700/875 | Loss: 0.0248 | LR: 1.5e-04 | Last 100 batches: 57.5s (0.58s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 54] Batch 800/875 | Loss: 0.0131 | LR: 1.5e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 54/150 finished | Avg Loss: 0.0180 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 55/150 started
+  [Epoch 55] Batch 100/875 | Loss: 0.0175 | LR: 1.5e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 55] Batch 200/875 | Loss: 0.0163 | LR: 1.5e-04 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 55] Batch 300/875 | Loss: 0.0252 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 55] Batch 400/875 | Loss: 0.0412 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 55] Batch 500/875 | Loss: 0.0068 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 55] Batch 600/875 | Loss: 0.0193 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 55] Batch 700/875 | Loss: 0.0335 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 48000] Generating sample grid...
+  [Step 48000] Grid saved to samples_diff/step_048000.png (13.7s)
+  [Epoch 55] Batch 800/875 | Loss: 0.0105 | LR: 1.4e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 55/150 finished | Avg Loss: 0.0187 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 56/150 started
+  [Epoch 56] Batch 100/875 | Loss: 0.0190 | LR: 1.4e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 56] Batch 200/875 | Loss: 0.0221 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 56] Batch 300/875 | Loss: 0.0229 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 56] Batch 400/875 | Loss: 0.0071 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 56] Batch 500/875 | Loss: 0.0167 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.4 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 56] Batch 600/875 | Loss: 0.0211 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 56] Batch 700/875 | Loss: 0.0248 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 56] Batch 800/875 | Loss: 0.0179 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 49000] Generating sample grid...
+  [Step 49000] Grid saved to samples_diff/step_049000.png (13.6s)
+<<< Epoch 56/150 finished | Avg Loss: 0.0184 | Time: 397.5s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 57/150 started
+  [Epoch 57] Batch 100/875 | Loss: 0.0085 | LR: 1.4e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 57] Batch 200/875 | Loss: 0.0100 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 57] Batch 300/875 | Loss: 0.0127 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 57] Batch 400/875 | Loss: 0.0166 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 57] Batch 500/875 | Loss: 0.0111 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 57] Batch 600/875 | Loss: 0.0155 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 57] Batch 700/875 | Loss: 0.0061 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 57] Batch 800/875 | Loss: 0.0211 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 57/150 finished | Avg Loss: 0.0183 | Time: 383.7s (6.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 58/150 started
+  [Epoch 58] Batch 100/875 | Loss: 0.0130 | LR: 1.4e-04 | Last 100 batches: 44.2s (0.44s/batch) | Speed: 36.2 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 50000] Generating sample grid...
+  [Step 50000] Grid saved to samples_diff/step_050000.png (13.6s)
+  [Epoch 58] Batch 200/875 | Loss: 0.0138 | LR: 1.4e-04 | Last 100 batches: 57.4s (0.57s/batch) | Speed: 27.9 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 58] Batch 300/875 | Loss: 0.0138 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 58] Batch 400/875 | Loss: 0.0188 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 58] Batch 500/875 | Loss: 0.0256 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 58] Batch 600/875 | Loss: 0.0250 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 58] Batch 700/875 | Loss: 0.0107 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 58] Batch 800/875 | Loss: 0.0268 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 58/150 finished | Avg Loss: 0.0183 | Time: 397.6s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 59/150 started
+  [Epoch 59] Batch 100/875 | Loss: 0.0211 | LR: 1.4e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 59] Batch 200/875 | Loss: 0.0113 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 51000] Generating sample grid...
+  [Step 51000] Grid saved to samples_diff/step_051000.png (13.7s)
+  [Epoch 59] Batch 300/875 | Loss: 0.0143 | LR: 1.4e-04 | Last 100 batches: 57.5s (0.58s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 59] Batch 400/875 | Loss: 0.0107 | LR: 1.4e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 59] Batch 500/875 | Loss: 0.0181 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 59] Batch 600/875 | Loss: 0.0238 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 59] Batch 700/875 | Loss: 0.0345 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 59] Batch 800/875 | Loss: 0.0103 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 59/150 finished | Avg Loss: 0.0180 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 60/150 started
+  [Epoch 60] Batch 100/875 | Loss: 0.0342 | LR: 1.4e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 60] Batch 200/875 | Loss: 0.0108 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 60] Batch 300/875 | Loss: 0.0444 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 52000] Generating sample grid...
+  [Step 52000] Grid saved to samples_diff/step_052000.png (13.7s)
+  [Epoch 60] Batch 400/875 | Loss: 0.0176 | LR: 1.4e-04 | Last 100 batches: 57.5s (0.58s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 60] Batch 500/875 | Loss: 0.0196 | LR: 1.4e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 60] Batch 600/875 | Loss: 0.0193 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 60] Batch 700/875 | Loss: 0.0090 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 60] Batch 800/875 | Loss: 0.0236 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 60/150 finished | Avg Loss: 0.0183 | Time: 397.5s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+  EMA snapshot saved: checkpoints_diff/ema_epoch_60.pt
+
+>>> Epoch 61/150 started
+  [Epoch 61] Batch 100/875 | Loss: 0.0123 | LR: 1.3e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 61] Batch 200/875 | Loss: 0.0121 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 61] Batch 300/875 | Loss: 0.0241 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 61] Batch 400/875 | Loss: 0.0167 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 61] Batch 500/875 | Loss: 0.0244 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 53000] Generating sample grid...
+  [Step 53000] Grid saved to samples_diff/step_053000.png (13.6s)
+  [Epoch 61] Batch 600/875 | Loss: 0.0158 | LR: 1.3e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 61] Batch 700/875 | Loss: 0.0084 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 61] Batch 800/875 | Loss: 0.0163 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 61/150 finished | Avg Loss: 0.0183 | Time: 397.4s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 62/150 started
+  [Epoch 62] Batch 100/875 | Loss: 0.0137 | LR: 1.3e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 62] Batch 200/875 | Loss: 0.0099 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 62] Batch 300/875 | Loss: 0.0184 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 62] Batch 400/875 | Loss: 0.0171 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 62] Batch 500/875 | Loss: 0.0184 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 62] Batch 600/875 | Loss: 0.0221 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 54000] Generating sample grid...
+  [Step 54000] Grid saved to samples_diff/step_054000.png (13.7s)
+  [Epoch 62] Batch 700/875 | Loss: 0.0261 | LR: 1.3e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 62] Batch 800/875 | Loss: 0.0135 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 62/150 finished | Avg Loss: 0.0185 | Time: 397.5s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 63/150 started
+  [Epoch 63] Batch 100/875 | Loss: 0.0146 | LR: 1.3e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 63] Batch 200/875 | Loss: 0.0121 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 63] Batch 300/875 | Loss: 0.0223 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 63] Batch 400/875 | Loss: 0.0173 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 63] Batch 500/875 | Loss: 0.0204 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 63] Batch 600/875 | Loss: 0.0231 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 63] Batch 700/875 | Loss: 0.0129 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 55000] Generating sample grid...
+  [Step 55000] Grid saved to samples_diff/step_055000.png (13.7s)
+  [Epoch 63] Batch 800/875 | Loss: 0.0162 | LR: 1.3e-04 | Last 100 batches: 57.5s (0.58s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 63/150 finished | Avg Loss: 0.0184 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 64/150 started
+  [Epoch 64] Batch 100/875 | Loss: 0.0103 | LR: 1.3e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 64] Batch 200/875 | Loss: 0.0238 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 64] Batch 300/875 | Loss: 0.0399 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 64] Batch 400/875 | Loss: 0.0174 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 64] Batch 500/875 | Loss: 0.0224 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 64] Batch 600/875 | Loss: 0.0114 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 64] Batch 700/875 | Loss: 0.0225 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 64] Batch 800/875 | Loss: 0.0170 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 56000] Generating sample grid...
+  [Step 56000] Grid saved to samples_diff/step_056000.png (13.7s)
+<<< Epoch 64/150 finished | Avg Loss: 0.0182 | Time: 397.4s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 65/150 started
+  [Epoch 65] Batch 100/875 | Loss: 0.0163 | LR: 1.3e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 65] Batch 200/875 | Loss: 0.0186 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 65] Batch 300/875 | Loss: 0.0210 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 65] Batch 400/875 | Loss: 0.0224 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 65] Batch 500/875 | Loss: 0.0280 | LR: 1.3e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 65] Batch 600/875 | Loss: 0.0359 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 65] Batch 700/875 | Loss: 0.0257 | LR: 1.3e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 65] Batch 800/875 | Loss: 0.0174 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 65/150 finished | Avg Loss: 0.0178 | Time: 383.7s (6.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 66/150 started
+  [Epoch 66] Batch 100/875 | Loss: 0.0142 | LR: 1.2e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 57000] Generating sample grid...
+  [Step 57000] Grid saved to samples_diff/step_057000.png (13.6s)
+  [Epoch 66] Batch 200/875 | Loss: 0.0139 | LR: 1.2e-04 | Last 100 batches: 57.4s (0.57s/batch) | Speed: 27.9 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 66] Batch 300/875 | Loss: 0.0143 | LR: 1.2e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.4 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 66] Batch 400/875 | Loss: 0.0251 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 66] Batch 500/875 | Loss: 0.0156 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 66] Batch 600/875 | Loss: 0.0077 | LR: 1.2e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 66] Batch 700/875 | Loss: 0.0315 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 66] Batch 800/875 | Loss: 0.0175 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 66/150 finished | Avg Loss: 0.0174 | Time: 397.5s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 67/150 started
+  [Epoch 67] Batch 100/875 | Loss: 0.0217 | LR: 1.2e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 67] Batch 200/875 | Loss: 0.0140 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 58000] Generating sample grid...
+  [Step 58000] Grid saved to samples_diff/step_058000.png (13.7s)
+  [Epoch 67] Batch 300/875 | Loss: 0.0128 | LR: 1.2e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 67] Batch 400/875 | Loss: 0.0154 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 67] Batch 500/875 | Loss: 0.0180 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 67] Batch 600/875 | Loss: 0.0122 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 67] Batch 700/875 | Loss: 0.0167 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 67] Batch 800/875 | Loss: 0.0162 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 67/150 finished | Avg Loss: 0.0183 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 68/150 started
+  [Epoch 68] Batch 100/875 | Loss: 0.0204 | LR: 1.2e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 68] Batch 200/875 | Loss: 0.0172 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 68] Batch 300/875 | Loss: 0.0273 | LR: 1.2e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 59000] Generating sample grid...
+  [Step 59000] Grid saved to samples_diff/step_059000.png (13.7s)
+  [Epoch 68] Batch 400/875 | Loss: 0.0061 | LR: 1.2e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 68] Batch 500/875 | Loss: 0.0148 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 68] Batch 600/875 | Loss: 0.0113 | LR: 1.2e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.4 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 68] Batch 700/875 | Loss: 0.0165 | LR: 1.2e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 68] Batch 800/875 | Loss: 0.0460 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 68/150 finished | Avg Loss: 0.0181 | Time: 397.5s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 69/150 started
+  [Epoch 69] Batch 100/875 | Loss: 0.0248 | LR: 1.2e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 69] Batch 200/875 | Loss: 0.0184 | LR: 1.2e-04 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 69] Batch 300/875 | Loss: 0.0284 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 69] Batch 400/875 | Loss: 0.0197 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 69] Batch 500/875 | Loss: 0.0056 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 60000] Generating sample grid...
+  [Step 60000] Grid saved to samples_diff/step_060000.png (13.6s)
+  [Epoch 69] Batch 600/875 | Loss: 0.0240 | LR: 1.2e-04 | Last 100 batches: 57.4s (0.57s/batch) | Speed: 27.9 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 69] Batch 700/875 | Loss: 0.0185 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 69] Batch 800/875 | Loss: 0.0207 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 69/150 finished | Avg Loss: 0.0182 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 70/150 started
+  [Epoch 70] Batch 100/875 | Loss: 0.0159 | LR: 1.2e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 70] Batch 200/875 | Loss: 0.0104 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 70] Batch 300/875 | Loss: 0.0180 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 70] Batch 400/875 | Loss: 0.0163 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 70] Batch 500/875 | Loss: 0.0184 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 70] Batch 600/875 | Loss: 0.0213 | LR: 1.2e-04 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 61000] Generating sample grid...
+  [Step 61000] Grid saved to samples_diff/step_061000.png (13.7s)
+  [Epoch 70] Batch 700/875 | Loss: 0.0517 | LR: 1.2e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 70] Batch 800/875 | Loss: 0.0154 | LR: 1.2e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 70/150 finished | Avg Loss: 0.0180 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+  EMA snapshot saved: checkpoints_diff/ema_epoch_70.pt
+
+>>> Epoch 71/150 started
+  [Epoch 71] Batch 100/875 | Loss: 0.0088 | LR: 1.1e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 71] Batch 200/875 | Loss: 0.0165 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 71] Batch 300/875 | Loss: 0.0229 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 71] Batch 400/875 | Loss: 0.0186 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 71] Batch 500/875 | Loss: 0.0215 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 71] Batch 600/875 | Loss: 0.0120 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 71] Batch 700/875 | Loss: 0.0114 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 62000] Generating sample grid...
+  [Step 62000] Grid saved to samples_diff/step_062000.png (13.7s)
+  [Epoch 71] Batch 800/875 | Loss: 0.0204 | LR: 1.1e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 71/150 finished | Avg Loss: 0.0177 | Time: 397.0s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 72/150 started
+  [Epoch 72] Batch 100/875 | Loss: 0.0140 | LR: 1.1e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 72] Batch 200/875 | Loss: 0.0137 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 72] Batch 300/875 | Loss: 0.0132 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 72] Batch 400/875 | Loss: 0.0096 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 72] Batch 500/875 | Loss: 0.0109 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 72] Batch 600/875 | Loss: 0.0247 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 72] Batch 700/875 | Loss: 0.0127 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 72] Batch 800/875 | Loss: 0.0169 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 63000] Generating sample grid...
+  [Step 63000] Grid saved to samples_diff/step_063000.png (13.7s)
+<<< Epoch 72/150 finished | Avg Loss: 0.0179 | Time: 397.2s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 73/150 started
+  [Epoch 73] Batch 100/875 | Loss: 0.0223 | LR: 1.1e-04 | Last 100 batches: 44.2s (0.44s/batch) | Speed: 36.2 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 73] Batch 200/875 | Loss: 0.0210 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 73] Batch 300/875 | Loss: 0.0149 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 73] Batch 400/875 | Loss: 0.0273 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 73] Batch 500/875 | Loss: 0.0225 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 73] Batch 600/875 | Loss: 0.0102 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 73] Batch 700/875 | Loss: 0.0106 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 73] Batch 800/875 | Loss: 0.0186 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 73/150 finished | Avg Loss: 0.0175 | Time: 383.7s (6.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 74/150 started
+  [Epoch 74] Batch 100/875 | Loss: 0.0146 | LR: 1.1e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 64000] Generating sample grid...
+  [Step 64000] Grid saved to samples_diff/step_064000.png (13.7s)
+  [Epoch 74] Batch 200/875 | Loss: 0.0118 | LR: 1.1e-04 | Last 100 batches: 57.4s (0.57s/batch) | Speed: 27.9 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 74] Batch 300/875 | Loss: 0.0236 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 74] Batch 400/875 | Loss: 0.0181 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 74] Batch 500/875 | Loss: 0.0255 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 74] Batch 600/875 | Loss: 0.0115 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 74] Batch 700/875 | Loss: 0.0234 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 74] Batch 800/875 | Loss: 0.0135 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 74/150 finished | Avg Loss: 0.0182 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 75/150 started
+  [Epoch 75] Batch 100/875 | Loss: 0.0135 | LR: 1.1e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 75] Batch 200/875 | Loss: 0.0150 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 65000] Generating sample grid...
+  [Step 65000] Grid saved to samples_diff/step_065000.png (13.7s)
+  [Epoch 75] Batch 300/875 | Loss: 0.0125 | LR: 1.1e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 75] Batch 400/875 | Loss: 0.0072 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 75] Batch 500/875 | Loss: 0.0132 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 75] Batch 600/875 | Loss: 0.0256 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 75] Batch 700/875 | Loss: 0.0310 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 75] Batch 800/875 | Loss: 0.0094 | LR: 1.1e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 75/150 finished | Avg Loss: 0.0177 | Time: 397.2s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 76/150 started
+  [Epoch 76] Batch 100/875 | Loss: 0.0195 | LR: 1.0e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 76] Batch 200/875 | Loss: 0.0117 | LR: 1.0e-04 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 76] Batch 300/875 | Loss: 0.0351 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 66000] Generating sample grid...
+  [Step 66000] Grid saved to samples_diff/step_066000.png (13.6s)
+  [Epoch 76] Batch 400/875 | Loss: 0.0238 | LR: 1.0e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 76] Batch 500/875 | Loss: 0.0155 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 76] Batch 600/875 | Loss: 0.0140 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 76] Batch 700/875 | Loss: 0.0115 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 76] Batch 800/875 | Loss: 0.0276 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 76/150 finished | Avg Loss: 0.0176 | Time: 397.2s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 77/150 started
+  [Epoch 77] Batch 100/875 | Loss: 0.0082 | LR: 1.0e-04 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 77] Batch 200/875 | Loss: 0.0168 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 77] Batch 300/875 | Loss: 0.0152 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 77] Batch 400/875 | Loss: 0.0104 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 77] Batch 500/875 | Loss: 0.0284 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 67000] Generating sample grid...
+  [Step 67000] Grid saved to samples_diff/step_067000.png (13.7s)
+  [Epoch 77] Batch 600/875 | Loss: 0.0211 | LR: 1.0e-04 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 77] Batch 700/875 | Loss: 0.0210 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 77] Batch 800/875 | Loss: 0.0106 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 77/150 finished | Avg Loss: 0.0177 | Time: 397.2s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 78/150 started
+  [Epoch 78] Batch 100/875 | Loss: 0.0157 | LR: 1.0e-04 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 78] Batch 200/875 | Loss: 0.0189 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 78] Batch 300/875 | Loss: 0.0274 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 78] Batch 400/875 | Loss: 0.0095 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 78] Batch 500/875 | Loss: 0.0169 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 78] Batch 600/875 | Loss: 0.0114 | LR: 1.0e-04 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 68000] Generating sample grid...
+  [Step 68000] Grid saved to samples_diff/step_068000.png (13.6s)
+  [Epoch 78] Batch 700/875 | Loss: 0.0228 | LR: 9.9e-05 | Last 100 batches: 57.4s (0.57s/batch) | Speed: 27.9 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 78] Batch 800/875 | Loss: 0.0287 | LR: 9.9e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 78/150 finished | Avg Loss: 0.0179 | Time: 397.2s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 79/150 started
+  [Epoch 79] Batch 100/875 | Loss: 0.0288 | LR: 9.9e-05 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 79] Batch 200/875 | Loss: 0.0262 | LR: 9.9e-05 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 79] Batch 300/875 | Loss: 0.0223 | LR: 9.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 79] Batch 400/875 | Loss: 0.0115 | LR: 9.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 79] Batch 500/875 | Loss: 0.0158 | LR: 9.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 79] Batch 600/875 | Loss: 0.0081 | LR: 9.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 79] Batch 700/875 | Loss: 0.0110 | LR: 9.7e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 69000] Generating sample grid...
+  [Step 69000] Grid saved to samples_diff/step_069000.png (13.7s)
+  [Epoch 79] Batch 800/875 | Loss: 0.0068 | LR: 9.7e-05 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 79/150 finished | Avg Loss: 0.0175 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 80/150 started
+  [Epoch 80] Batch 100/875 | Loss: 0.0213 | LR: 9.7e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 80] Batch 200/875 | Loss: 0.0166 | LR: 9.7e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 80] Batch 300/875 | Loss: 0.0047 | LR: 9.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 80] Batch 400/875 | Loss: 0.0202 | LR: 9.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 80] Batch 500/875 | Loss: 0.0152 | LR: 9.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 80] Batch 600/875 | Loss: 0.0114 | LR: 9.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 80] Batch 700/875 | Loss: 0.0178 | LR: 9.5e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 80] Batch 800/875 | Loss: 0.0225 | LR: 9.5e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 70000] Generating sample grid...
+  [Step 70000] Grid saved to samples_diff/step_070000.png (13.7s)
+<<< Epoch 80/150 finished | Avg Loss: 0.0180 | Time: 397.1s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+  EMA snapshot saved: checkpoints_diff/ema_epoch_80.pt
+
+>>> Epoch 81/150 started
+  [Epoch 81] Batch 100/875 | Loss: 0.0122 | LR: 9.5e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 81] Batch 200/875 | Loss: 0.0149 | LR: 9.5e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 81] Batch 300/875 | Loss: 0.0149 | LR: 9.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 81] Batch 400/875 | Loss: 0.0165 | LR: 9.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 81] Batch 500/875 | Loss: 0.0132 | LR: 9.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 81] Batch 600/875 | Loss: 0.0139 | LR: 9.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 81] Batch 700/875 | Loss: 0.0241 | LR: 9.3e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 81] Batch 800/875 | Loss: 0.0224 | LR: 9.3e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 81/150 finished | Avg Loss: 0.0175 | Time: 383.5s (6.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 82/150 started
+  [Epoch 82] Batch 100/875 | Loss: 0.0153 | LR: 9.3e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 71000] Generating sample grid...
+  [Step 71000] Grid saved to samples_diff/step_071000.png (13.7s)
+  [Epoch 82] Batch 200/875 | Loss: 0.0103 | LR: 9.3e-05 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 82] Batch 300/875 | Loss: 0.0171 | LR: 9.2e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 82] Batch 400/875 | Loss: 0.0250 | LR: 9.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 82] Batch 500/875 | Loss: 0.0076 | LR: 9.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 82] Batch 600/875 | Loss: 0.0145 | LR: 9.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 82] Batch 700/875 | Loss: 0.0103 | LR: 9.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 82] Batch 800/875 | Loss: 0.0135 | LR: 9.1e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 82/150 finished | Avg Loss: 0.0179 | Time: 397.1s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 83/150 started
+  [Epoch 83] Batch 100/875 | Loss: 0.0276 | LR: 9.1e-05 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 83] Batch 200/875 | Loss: 0.0172 | LR: 9.1e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 72000] Generating sample grid...
+  [Step 72000] Grid saved to samples_diff/step_072000.png (13.7s)
+  [Epoch 83] Batch 300/875 | Loss: 0.0056 | LR: 9.0e-05 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 83] Batch 400/875 | Loss: 0.0257 | LR: 9.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 83] Batch 500/875 | Loss: 0.0214 | LR: 9.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 83] Batch 600/875 | Loss: 0.0077 | LR: 9.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 83] Batch 700/875 | Loss: 0.0174 | LR: 9.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 83] Batch 800/875 | Loss: 0.0131 | LR: 8.9e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 83/150 finished | Avg Loss: 0.0177 | Time: 397.2s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 84/150 started
+  [Epoch 84] Batch 100/875 | Loss: 0.0177 | LR: 8.9e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 84] Batch 200/875 | Loss: 0.0163 | LR: 8.9e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 84] Batch 300/875 | Loss: 0.0053 | LR: 8.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 73000] Generating sample grid...
+  [Step 73000] Grid saved to samples_diff/step_073000.png (13.7s)
+  [Epoch 84] Batch 400/875 | Loss: 0.0163 | LR: 8.8e-05 | Last 100 batches: 57.5s (0.58s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 84] Batch 500/875 | Loss: 0.0174 | LR: 8.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 84] Batch 600/875 | Loss: 0.0090 | LR: 8.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 84] Batch 700/875 | Loss: 0.0194 | LR: 8.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 84] Batch 800/875 | Loss: 0.0197 | LR: 8.7e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 84/150 finished | Avg Loss: 0.0177 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 85/150 started
+  [Epoch 85] Batch 100/875 | Loss: 0.0265 | LR: 8.7e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.4 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 85] Batch 200/875 | Loss: 0.0185 | LR: 8.7e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 85] Batch 300/875 | Loss: 0.0285 | LR: 8.7e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 85] Batch 400/875 | Loss: 0.0308 | LR: 8.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 85] Batch 500/875 | Loss: 0.0287 | LR: 8.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 74000] Generating sample grid...
+  [Step 74000] Grid saved to samples_diff/step_074000.png (13.7s)
+  [Epoch 85] Batch 600/875 | Loss: 0.0127 | LR: 8.6e-05 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 85] Batch 700/875 | Loss: 0.0107 | LR: 8.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 85] Batch 800/875 | Loss: 0.0188 | LR: 8.5e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 85/150 finished | Avg Loss: 0.0183 | Time: 397.1s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 86/150 started
+  [Epoch 86] Batch 100/875 | Loss: 0.0121 | LR: 8.5e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 86] Batch 200/875 | Loss: 0.0327 | LR: 8.5e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 86] Batch 300/875 | Loss: 0.0092 | LR: 8.5e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 86] Batch 400/875 | Loss: 0.0166 | LR: 8.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 86] Batch 500/875 | Loss: 0.0058 | LR: 8.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 86] Batch 600/875 | Loss: 0.0143 | LR: 8.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 75000] Generating sample grid...
+  [Step 75000] Grid saved to samples_diff/step_075000.png (13.6s)
+  [Epoch 86] Batch 700/875 | Loss: 0.0156 | LR: 8.4e-05 | Last 100 batches: 57.4s (0.57s/batch) | Speed: 27.9 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 86] Batch 800/875 | Loss: 0.0168 | LR: 8.3e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 86/150 finished | Avg Loss: 0.0179 | Time: 397.1s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 87/150 started
+  [Epoch 87] Batch 100/875 | Loss: 0.0222 | LR: 8.3e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 87] Batch 200/875 | Loss: 0.0138 | LR: 8.3e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 87] Batch 300/875 | Loss: 0.0155 | LR: 8.3e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 87] Batch 400/875 | Loss: 0.0175 | LR: 8.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 87] Batch 500/875 | Loss: 0.0209 | LR: 8.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 87] Batch 600/875 | Loss: 0.0213 | LR: 8.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 87] Batch 700/875 | Loss: 0.0098 | LR: 8.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 76000] Generating sample grid...
+  [Step 76000] Grid saved to samples_diff/step_076000.png (13.7s)
+  [Epoch 87] Batch 800/875 | Loss: 0.0100 | LR: 8.2e-05 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 87/150 finished | Avg Loss: 0.0176 | Time: 397.1s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 88/150 started
+  [Epoch 88] Batch 100/875 | Loss: 0.0243 | LR: 8.1e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 88] Batch 200/875 | Loss: 0.0087 | LR: 8.1e-05 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 88] Batch 300/875 | Loss: 0.0169 | LR: 8.1e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 88] Batch 400/875 | Loss: 0.0185 | LR: 8.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 88] Batch 500/875 | Loss: 0.0094 | LR: 8.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 88] Batch 600/875 | Loss: 0.0282 | LR: 8.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 88] Batch 700/875 | Loss: 0.0194 | LR: 8.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 88] Batch 800/875 | Loss: 0.0092 | LR: 8.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 77000] Generating sample grid...
+  [Step 77000] Grid saved to samples_diff/step_077000.png (13.6s)
+<<< Epoch 88/150 finished | Avg Loss: 0.0169 | Time: 397.1s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 89/150 started
+  [Epoch 89] Batch 100/875 | Loss: 0.0096 | LR: 7.9e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 89] Batch 200/875 | Loss: 0.0131 | LR: 7.9e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 89] Batch 300/875 | Loss: 0.0368 | LR: 7.9e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 89] Batch 400/875 | Loss: 0.0162 | LR: 7.9e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 89] Batch 500/875 | Loss: 0.0179 | LR: 7.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 89] Batch 600/875 | Loss: 0.0180 | LR: 7.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 89] Batch 700/875 | Loss: 0.0160 | LR: 7.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 89] Batch 800/875 | Loss: 0.0350 | LR: 7.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 89/150 finished | Avg Loss: 0.0178 | Time: 383.7s (6.4 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 90/150 started
+  [Epoch 90] Batch 100/875 | Loss: 0.0166 | LR: 7.7e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 78000] Generating sample grid...
+  [Step 78000] Grid saved to samples_diff/step_078000.png (13.6s)
+  [Epoch 90] Batch 200/875 | Loss: 0.0109 | LR: 7.7e-05 | Last 100 batches: 57.4s (0.57s/batch) | Speed: 27.9 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 90] Batch 300/875 | Loss: 0.0147 | LR: 7.7e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 90] Batch 400/875 | Loss: 0.0191 | LR: 7.7e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 90] Batch 500/875 | Loss: 0.0159 | LR: 7.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 90] Batch 600/875 | Loss: 0.0248 | LR: 7.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 90] Batch 700/875 | Loss: 0.0195 | LR: 7.6e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 90] Batch 800/875 | Loss: 0.0139 | LR: 7.6e-05 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 90/150 finished | Avg Loss: 0.0178 | Time: 397.2s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+  EMA snapshot saved: checkpoints_diff/ema_epoch_90.pt
+
+>>> Epoch 91/150 started
+  [Epoch 91] Batch 100/875 | Loss: 0.0148 | LR: 7.5e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 91] Batch 200/875 | Loss: 0.0146 | LR: 7.5e-05 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 79000] Generating sample grid...
+  [Step 79000] Grid saved to samples_diff/step_079000.png (13.7s)
+  [Epoch 91] Batch 300/875 | Loss: 0.0160 | LR: 7.5e-05 | Last 100 batches: 57.4s (0.57s/batch) | Speed: 27.9 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 91] Batch 400/875 | Loss: 0.0097 | LR: 7.5e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 91] Batch 500/875 | Loss: 0.0197 | LR: 7.5e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 91] Batch 600/875 | Loss: 0.0140 | LR: 7.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 91] Batch 700/875 | Loss: 0.0192 | LR: 7.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 91] Batch 800/875 | Loss: 0.0264 | LR: 7.4e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 91/150 finished | Avg Loss: 0.0180 | Time: 397.0s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 92/150 started
+  [Epoch 92] Batch 100/875 | Loss: 0.0099 | LR: 7.4e-05 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 92] Batch 200/875 | Loss: 0.0160 | LR: 7.3e-05 | Last 100 batches: 43.7s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 92] Batch 300/875 | Loss: 0.0205 | LR: 7.3e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 80000] Generating sample grid...
+  [Step 80000] Grid saved to samples_diff/step_080000.png (13.6s)
+  [Epoch 92] Batch 400/875 | Loss: 0.0102 | LR: 7.3e-05 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 92] Batch 500/875 | Loss: 0.0268 | LR: 7.3e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 92] Batch 600/875 | Loss: 0.0116 | LR: 7.2e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 92] Batch 700/875 | Loss: 0.0092 | LR: 7.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 92] Batch 800/875 | Loss: 0.0084 | LR: 7.2e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 92/150 finished | Avg Loss: 0.0171 | Time: 397.4s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 93/150 started
+  [Epoch 93] Batch 100/875 | Loss: 0.0181 | LR: 7.2e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 93] Batch 200/875 | Loss: 0.0118 | LR: 7.1e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 93] Batch 300/875 | Loss: 0.0153 | LR: 7.1e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 93] Batch 400/875 | Loss: 0.0093 | LR: 7.1e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 93] Batch 500/875 | Loss: 0.0181 | LR: 7.1e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 81000] Generating sample grid...
+  [Step 81000] Grid saved to samples_diff/step_081000.png (13.6s)
+  [Epoch 93] Batch 600/875 | Loss: 0.0166 | LR: 7.1e-05 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 93] Batch 700/875 | Loss: 0.0247 | LR: 7.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 93] Batch 800/875 | Loss: 0.0296 | LR: 7.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 93/150 finished | Avg Loss: 0.0176 | Time: 397.3s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 94/150 started
+  [Epoch 94] Batch 100/875 | Loss: 0.0085 | LR: 7.0e-05 | Last 100 batches: 44.0s (0.44s/batch) | Speed: 36.4 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 94] Batch 200/875 | Loss: 0.0132 | LR: 7.0e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.6 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 94] Batch 300/875 | Loss: 0.0106 | LR: 6.9e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 94] Batch 400/875 | Loss: 0.0325 | LR: 6.9e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.4 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 94] Batch 500/875 | Loss: 0.0065 | LR: 6.9e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 94] Batch 600/875 | Loss: 0.0087 | LR: 6.9e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.4 img/s | GPU mem: 1.6/23.7 GB
+
+  [Step 82000] Generating sample grid...
+  [Step 82000] Grid saved to samples_diff/step_082000.png (13.7s)
+  [Epoch 94] Batch 700/875 | Loss: 0.0129 | LR: 6.9e-05 | Last 100 batches: 57.5s (0.57s/batch) | Speed: 27.8 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 94] Batch 800/875 | Loss: 0.0142 | LR: 6.8e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+<<< Epoch 94/150 finished | Avg Loss: 0.0178 | Time: 397.7s (6.6 min)
+  Checkpoint saved: checkpoints_diff/latest.pt
+
+>>> Epoch 95/150 started
+  [Epoch 95] Batch 100/875 | Loss: 0.0206 | LR: 6.8e-05 | Last 100 batches: 44.1s (0.44s/batch) | Speed: 36.3 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 95] Batch 200/875 | Loss: 0.0401 | LR: 6.8e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 95] Batch 300/875 | Loss: 0.0347 | LR: 6.8e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 95] Batch 400/875 | Loss: 0.0338 | LR: 6.7e-05 | Last 100 batches: 43.8s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
+  [Epoch 95] Batch 500/875 | Loss: 0.0197 | LR: 6.7e-05 | Last 100 batches: 43.9s (0.44s/batch) | Speed: 36.5 img/s | GPU mem: 1.6/23.7 GB
